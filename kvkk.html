@@ -44,18 +44,20 @@ footer { max-width: 760px; margin: 56px auto 0; color: #64748b; font-size: 13px;
 <li><strong>Araç verileri:</strong> araç tipi, 100 km yakıt tüketimi, yakıt litre fiyatı, kilometre sayacı, bakım aralıkları.</li>
 <li><strong>Tercih verileri:</strong> aylık net hedef, vergi rezerv oranı, bildirim tercihi, dil.</li>
 <li><strong>Teknik veriler:</strong> uygulama sürümü, cihaz içi hata günlükleri (yalnızca cihazda).</li>
+<li><strong>Davet verisi (isteğe bağlı):</strong> yalnızca &quot;Arkadaşını getir&quot; ekranını açtığında üretilen rastgele davet kodu ve davet sayısı. Bu veri Apple CloudKit&#x27;te saklanır.</li>
 </ul>
-<p>Kimlik (ad, soyad, TCKN), iletişim (telefon, e-posta), konum ve ödeme kartı verileri <strong>toplanmaz</strong>.</p>
+<p>Kimlik (ad, soyad, TCKN), iletişim (telefon, e-posta), konum ve ödeme kartı verileri <strong>toplanmaz</strong>. Davet kodu rastgele üretilir ve kimliğinle ilişkilendirilmez.</p>
 <h2>2. İşleme amaçları</h2>
 <ol>
 <li>Net kazanç hesabı ve aylık raporlama (sözleşmenin ifası — KVKK m. 5/2-c).</li>
 <li>Muhasebeci için PDF ve yedek için JSON dışa aktarımı (senin talebin — m. 5/2-c).</li>
 <li>Bakım/yağ hatırlatıcısı ve gün sonu bildirimleri (açık rıza veya meşru menfaat — m. 5/1 ve 5/2-f).</li>
 <li>Abonelik satın alımının doğrulanması (Apple StoreKit üzerinden — m. 5/2-c).</li>
+<li>&quot;Arkadaşını getir&quot; özelliğinde davet kodunun oluşturulması ve davet sayısının tutulması — yalnızca bu ekranı açtığında (açık rıza — m. 5/1).</li>
 </ol>
 <p>Veriler hiçbir şekilde pazarlama, profilleme veya otomatik karar verme amacıyla kullanılmaz.</p>
 <h2>3. Hukuki sebep ve toplama yöntemi</h2>
-<p>Vardiya, kazanç ve gider verileri, uygulamanın ekranlarından doğrudan senin girişinle, elektronik ortamda toplanır ve **fiilen cihazında** işlenir; bu veriler cihaz dışına çıkmaz.
+<p>Vardiya, kazanç ve gider verileri, uygulamanın ekranlarından doğrudan senin girişinle, elektronik ortamda toplanır ve <strong>fiilen cihazında</strong> işlenir; bu veriler cihaz dışına çıkmaz.
 
 Davet kodu ve davet sayısı ise yalnızca "Arkadaşını getir" ekranını açtığında, senin eyleminle üretilir ve Apple CloudKit'e yazılır. Bu ekranı açmazsan söz konusu veri hiç oluşmaz (açık rıza — KVKK m. 5/1).</p>
 <h2>4. Aktarım</h2>
@@ -64,7 +66,8 @@ Davet kodu ve davet sayısı ise yalnızca "Arkadaşını getir" ekranını açt
 <p><strong>c) Yurt dışı aktarım:</strong> Apple&#x27;ın sunucuları yurt dışında (ABD / Avrupa Birliği) bulunmaktadır. Bu aktarım KVKK m. 9 kapsamında, Apple&#x27;ın uyguladığı standart sözleşme hükümleri ve uygun güvenceler çerçevesinde yapılır. Davet özelliği isteğe bağlıdır; kullanmazsan yurt dışına aktarım gerçekleşmez. Apple dışında alıcı grubu yoktur.</p>
 <p><strong>d) Dışa aktarım:</strong> PDF/JSON dosyaları yalnızca paylaşım menüsünde senin seçtiğin uygulamaya gider.</p>
 <h2>5. Saklama ve imha</h2>
-<p>Veriler, sen silene kadar cihazında saklanır. Silme talebi uygulama içinden anında yerine getirilir (Ayarlar &gt; Tüm verilerimi sil). Uygulamanın kaldırılması, iOS davranışı gereği uygulama kapsayıcısını da siler.</p>
+<p>Veriler, sen silene kadar cihazında saklanır. Silme talebi uygulama içinden anında yerine getirilir (Ayarlar &gt; Tüm verilerimi sil). Uygulamanın kaldırılması, iOS davranışı gereği uygulama kapsayıcısını da siler.
+<p>CloudKit&#x27;teki davet kodu ve davet sayısı, özelliği kullanmayı bıraktığın sürece saklanır. Silinmesini istediğinde talebin en geç 30 gün içinde yerine getirilir.</p></p>
 <h2>6. KVKK m. 11 kapsamındaki hakların</h2>
 <p>Kişisel verilerinin işlenip işlenmediğini öğrenme, işlenmişse buna ilişkin bilgi talep etme, işlenme amacını ve amaca uygun kullanılıp kullanılmadığını öğrenme, eksik/yanlış işlenmişse düzeltilmesini isteme, silinmesini veya yok edilmesini isteme, aktarıldığı üçüncü kişileri öğrenme, otomatik sistemlerle analiz sonucu aleyhine çıkan sonuca itiraz etme ve zararın giderilmesini talep etme.</p>
 <p>Başvurularını <a href="mailto:roadcite.app@gmail.com">roadcite.app@gmail.com</a> adresine iletebilirsin. Talepler en geç 30 gün içinde, ücretsiz olarak yanıtlanır.</p>
